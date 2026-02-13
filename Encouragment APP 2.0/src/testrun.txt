@@ -1,0 +1,8 @@
+/Users/jonathansonnek/Library/Java/JavaVirtualMachines/openjdk-25.0.1/Contents/Home/bin/java -javaagent:/Applications/IntelliJ IDEA.app/Contents/lib/idea_rt.jar=52357 -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /Users/jonathansonnek/Documents/GitHub/week-4-program-1-encouragement-app-jsonnek/out/production/Encouragment APP 2.0 Main
+Please enter your age:
+18
+How are you today? (good/ok/bad):
+ok
+Some days are just steady days. Do one small win today and call it progress.
+
+Process finished with exit code 0
